@@ -1,0 +1,18 @@
+# Dépendances PHP
+/vendor/
+
+# Fichiers environnement
+.env
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+
+# IDE / éditeurs
+.vscode/
+.idea/
+
+# Node si jamais
+node_modules/
